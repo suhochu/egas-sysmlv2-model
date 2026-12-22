@@ -1,0 +1,40 @@
+[viz.style.group.flow_edges]
+members = ["FlowUsage"]
+stroke-edge = "#1f6febff"
+text-edge = "#1f6febff"
+
+[viz.style.group.bind_edges]
+members = ["BindingConnectorAsUsage", "BindingConnector"]
+stroke-edge = "#c8d1da66"
+text-edge = "#c8d1da66"
+
+[viz.style.group.conn_edges]
+members = ["ConnectionUsage", "ConnectorAsUsage"]
+stroke-edge = "#e8590cff"
+text-edge = "#e8590cff"
+
+[viz.filters.state-transition]
+show-attributes-as = "hidden"
+
+[viz.style.group.state_transition_edges]
+members = ["TransitionUsage"]
+stroke-edge = "#7dd3fcff"
+text-edge = "#f1f5f9ff"
+
+[viz.filters.sequence]
+show-inherited-nodes = false
+
+[viz.style.group.timing_fdti]
+members = ["#TimingPhase"]
+conditions = { phase = "fdti" }
+stroke-edge = "#f59e0bff"
+text-edge = "#fde68aff"
+
+[viz.style.group.timing_frti]
+members = ["#TimingPhase"]
+conditions = { phase = "frti" }
+stroke-edge = "#34d399ff"
+text-edge = "#a7f3d0ff"
+
+[viz.compartments]
+show-inherited-rows = false
