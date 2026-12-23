@@ -5,8 +5,8 @@ text-edge = "#1f6febff"
 
 [viz.style.group.bind_edges]
 members = ["BindingConnectorAsUsage", "BindingConnector"]
-stroke-edge = "#c8d1da66"
-text-edge = "#c8d1da66"
+stroke-edge = "#000000ff"
+text-edge = "#000000ff"
 
 [viz.style.group.conn_edges]
 members = ["ConnectionUsage", "ConnectorAsUsage"]
@@ -18,8 +18,8 @@ show-attributes-as = "hidden"
 
 [viz.style.group.state_transition_edges]
 members = ["TransitionUsage"]
-stroke-edge = "#7dd3fcff"
-text-edge = "#f1f5f9ff"
+stroke-edge = "#1e3a8aff"
+text-edge = "#0f172aff"
 
 [viz.filters.sequence]
 show-inherited-nodes = false

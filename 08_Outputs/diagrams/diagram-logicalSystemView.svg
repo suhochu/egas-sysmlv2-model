@@ -60,16 +60,16 @@
   <polyline points="505,695 652,695 652,355 922.688,355" fill="none" stroke="#1F6FEB" stroke-opacity="1.000" stroke-width="0.5"/>
   <polyline points="930,363 801,363 801,703 512.312,703" fill="none" stroke="#1F6FEB" stroke-opacity="1.000" stroke-width="0.5"/>
   <polyline points="505,294.2 841,294.2 841,315 922.688,315" fill="none" stroke="#1F6FEB" stroke-opacity="1.000" stroke-width="0.5"/>
-  <polyline points="1285,886.6 841,886.6 841,671 930,671" fill="none" stroke="#C8D1DA" stroke-opacity="0.400" stroke-width="0.5"/>
-  <polyline points="1285,860.6 831,860.6 831,627 930,627" fill="none" stroke="#C8D1DA" stroke-opacity="0.400" stroke-width="0.5"/>
-  <polyline points="1285,834.6 821,834.6 821,582 930,582" fill="none" stroke="#C8D1DA" stroke-opacity="0.400" stroke-width="0.5"/>
-  <polyline points="1285,808.6 811,808.6 811,538 930,538" fill="none" stroke="#C8D1DA" stroke-opacity="0.400" stroke-width="0.5"/>
-  <polyline points="1285,784.6 58,784.6 58,699 155,699" fill="none" stroke="#C8D1DA" stroke-opacity="0.400" stroke-width="0.5"/>
-  <polyline points="1285,758.6 851,758.6 851,716 930,716" fill="none" stroke="#C8D1DA" stroke-opacity="0.400" stroke-width="0.5"/>
-  <polyline points="1285,256.6 831,256.6 831,493 930,493" fill="none" stroke="#C8D1DA" stroke-opacity="0.400" stroke-width="0.5"/>
-  <polyline points="1285,230.6 821,230.6 821,448 930,448" fill="none" stroke="#C8D1DA" stroke-opacity="0.400" stroke-width="0.5"/>
-  <polyline points="1285,204.6 811,204.6 811,404 930,404" fill="none" stroke="#C8D1DA" stroke-opacity="0.400" stroke-width="0.5"/>
-  <polyline points="1285,180.6 58,180.6 58,294 110,294" fill="none" stroke="#C8D1DA" stroke-opacity="0.400" stroke-width="0.5"/>
+  <polyline points="1285,886.6 841,886.6 841,671 930,671" fill="none" stroke="#000000" stroke-opacity="1.000" stroke-width="0.5"/>
+  <polyline points="1285,860.6 831,860.6 831,627 930,627" fill="none" stroke="#000000" stroke-opacity="1.000" stroke-width="0.5"/>
+  <polyline points="1285,834.6 821,834.6 821,582 930,582" fill="none" stroke="#000000" stroke-opacity="1.000" stroke-width="0.5"/>
+  <polyline points="1285,808.6 811,808.6 811,538 930,538" fill="none" stroke="#000000" stroke-opacity="1.000" stroke-width="0.5"/>
+  <polyline points="1285,784.6 58,784.6 58,699 155,699" fill="none" stroke="#000000" stroke-opacity="1.000" stroke-width="0.5"/>
+  <polyline points="1285,758.6 851,758.6 851,716 930,716" fill="none" stroke="#000000" stroke-opacity="1.000" stroke-width="0.5"/>
+  <polyline points="1285,256.6 831,256.6 831,493 930,493" fill="none" stroke="#000000" stroke-opacity="1.000" stroke-width="0.5"/>
+  <polyline points="1285,230.6 821,230.6 821,448 930,448" fill="none" stroke="#000000" stroke-opacity="1.000" stroke-width="0.5"/>
+  <polyline points="1285,204.6 811,204.6 811,404 930,404" fill="none" stroke="#000000" stroke-opacity="1.000" stroke-width="0.5"/>
+  <polyline points="1285,180.6 58,180.6 58,294 110,294" fill="none" stroke="#000000" stroke-opacity="1.000" stroke-width="0.5"/>
   <g transform="translate(930,355) rotate(-180) scale(0.75) translate(-4,-0)" fill="#1F6FEB" fill-opacity="1.000" stroke="#1F6FEB" stroke-opacity="1.000">
     <path d="M 5.75,0 L 13.75,4 L 13.75,-4 Z" fill="#1F6FEB" stroke="#1F6FEB" stroke-width="1.5" data-render="filled" fill-opacity="1.000" stroke-opacity="1.000"/>
   </g>
@@ -141,23 +141,23 @@
   <text x="952" y="400" font-family="Roboto, sans-serif" font-size="10" text-anchor="start"><tspan fill="#1A1A1A" fill-opacity="1.000">&lt;'LC-02'&gt; l1Control : Level1FunctionUnit</tspan></text>
   <text x="952" y="412" font-family="Roboto, sans-serif" font-size="10" text-anchor="start"><tspan fill="#1A1A1A" fill-opacity="1.000">&lt;'LC-03'&gt; l2Monitor : Level2MonitorUnit</tspan></text>
   <text x="952" y="424" font-family="Roboto, sans-serif" font-size="10" text-anchor="start"><tspan fill="#1A1A1A" fill-opacity="1.000">&lt;'LC-04'&gt; l2Reaction : Level2MonitorUnit</tspan></text>
-  <text x="952" y="436" font-family="Roboto, sans-serif" font-size="10" text-anchor="start"><tspan fill="#1A1A1A" fill-opacity="1.000">&lt;'LC-05'&gt; l2Output : AsilAllocatedComponent</tspan></text>
+  <text x="952" y="436" font-family="Roboto, sans-serif" font-size="10" text-anchor="start"><tspan fill="#1A1A1A" fill-opacity="1.000">&lt;'LC-05'&gt; l2Output : PowerOutputStage</tspan></text>
   <text x="952" y="448" font-family="Roboto, sans-serif" font-size="10" text-anchor="start"><tspan fill="#1A1A1A" fill-opacity="1.000">&lt;'LC-06'&gt; l3Monitor : MonitoringModule</tspan></text>
   <text x="1061.5" y="466.4" font-family="Roboto, sans-serif" font-size="8" text-anchor="middle"><tspan fill="#336680" fill-opacity="1.000" font-style="italic">connections</tspan></text>
-  <text x="952" y="482" font-family="Roboto, sans-serif" font-size="10" text-anchor="start"><tspan fill="#1A1A1A" fill-opacity="1.000">pedalFaultChannel</tspan></text>
-  <text x="952" y="494" font-family="Roboto, sans-serif" font-size="10" text-anchor="start"><tspan fill="#1A1A1A" fill-opacity="1.000">l1DiagSafeReqToCtrlChannel</tspan></text>
-  <text x="952" y="506" font-family="Roboto, sans-serif" font-size="10" text-anchor="start"><tspan fill="#1A1A1A" fill-opacity="1.000">l1DiagSafeReqToReactChannel</tspan></text>
-  <text x="952" y="518" font-family="Roboto, sans-serif" font-size="10" text-anchor="start"><tspan fill="#1A1A1A" fill-opacity="1.000">tpsFeedbackTapChannel</tspan></text>
-  <text x="952" y="530" font-family="Roboto, sans-serif" font-size="10" text-anchor="start"><tspan fill="#1A1A1A" fill-opacity="1.000">throttleCmdTapChannel</tspan></text>
-  <text x="952" y="542" font-family="Roboto, sans-serif" font-size="10" text-anchor="start"><tspan fill="#1A1A1A" fill-opacity="1.000">l2SafeReqToCtrlChannel</tspan></text>
-  <text x="952" y="554" font-family="Roboto, sans-serif" font-size="10" text-anchor="start"><tspan fill="#1A1A1A" fill-opacity="1.000">l2SafeReqToReactChannel</tspan></text>
-  <text x="952" y="566" font-family="Roboto, sans-serif" font-size="10" text-anchor="start"><tspan fill="#1A1A1A" fill-opacity="1.000">externalFaultChannel</tspan></text>
-  <text x="952" y="578" font-family="Roboto, sans-serif" font-size="10" text-anchor="start"><tspan fill="#1A1A1A" fill-opacity="1.000">throttleFaultChannel</tspan></text>
-  <text x="952" y="590" font-family="Roboto, sans-serif" font-size="10" text-anchor="start"><tspan fill="#1A1A1A" fill-opacity="1.000">l2IcoToReactChannel</tspan></text>
-  <text x="952" y="602" font-family="Roboto, sans-serif" font-size="10" text-anchor="start"><tspan fill="#1A1A1A" fill-opacity="1.000">l1DemandToReactChannel</tspan></text>
-  <text x="952" y="614" font-family="Roboto, sans-serif" font-size="10" text-anchor="start"><tspan fill="#1A1A1A" fill-opacity="1.000">safeDemandToOutChannel</tspan></text>
-  <text x="952" y="626" font-family="Roboto, sans-serif" font-size="10" text-anchor="start"><tspan fill="#1A1A1A" fill-opacity="1.000">reactIcoToOutChannel</tspan></text>
-  <text x="952" y="638" font-family="Roboto, sans-serif" font-size="10" text-anchor="start"><tspan fill="#1A1A1A" fill-opacity="1.000">l3ShutOffChannel</tspan></text>
+  <text x="952" y="482" font-family="Roboto, sans-serif" font-size="10" text-anchor="start"><tspan fill="#1A1A1A" fill-opacity="1.000">tpsFeedbackTapChannel</tspan></text>
+  <text x="952" y="494" font-family="Roboto, sans-serif" font-size="10" text-anchor="start"><tspan fill="#1A1A1A" fill-opacity="1.000">reactIcoToOutChannel</tspan></text>
+  <text x="952" y="506" font-family="Roboto, sans-serif" font-size="10" text-anchor="start"><tspan fill="#1A1A1A" fill-opacity="1.000">l3ShutOffChannel</tspan></text>
+  <text x="952" y="518" font-family="Roboto, sans-serif" font-size="10" text-anchor="start"><tspan fill="#1A1A1A" fill-opacity="1.000">pedalFaultChannel</tspan></text>
+  <text x="952" y="530" font-family="Roboto, sans-serif" font-size="10" text-anchor="start"><tspan fill="#1A1A1A" fill-opacity="1.000">l1DiagSafeReqToCtrlChannel</tspan></text>
+  <text x="952" y="542" font-family="Roboto, sans-serif" font-size="10" text-anchor="start"><tspan fill="#1A1A1A" fill-opacity="1.000">l1DiagSafeReqToReactChannel</tspan></text>
+  <text x="952" y="554" font-family="Roboto, sans-serif" font-size="10" text-anchor="start"><tspan fill="#1A1A1A" fill-opacity="1.000">throttleCmdTapChannel</tspan></text>
+  <text x="952" y="566" font-family="Roboto, sans-serif" font-size="10" text-anchor="start"><tspan fill="#1A1A1A" fill-opacity="1.000">l2SafeReqToCtrlChannel</tspan></text>
+  <text x="952" y="578" font-family="Roboto, sans-serif" font-size="10" text-anchor="start"><tspan fill="#1A1A1A" fill-opacity="1.000">l2SafeReqToReactChannel</tspan></text>
+  <text x="952" y="590" font-family="Roboto, sans-serif" font-size="10" text-anchor="start"><tspan fill="#1A1A1A" fill-opacity="1.000">externalFaultChannel</tspan></text>
+  <text x="952" y="602" font-family="Roboto, sans-serif" font-size="10" text-anchor="start"><tspan fill="#1A1A1A" fill-opacity="1.000">throttleFaultChannel</tspan></text>
+  <text x="952" y="614" font-family="Roboto, sans-serif" font-size="10" text-anchor="start"><tspan fill="#1A1A1A" fill-opacity="1.000">l2IcoToReactChannel</tspan></text>
+  <text x="952" y="626" font-family="Roboto, sans-serif" font-size="10" text-anchor="start"><tspan fill="#1A1A1A" fill-opacity="1.000">l1DemandToReactChannel</tspan></text>
+  <text x="952" y="638" font-family="Roboto, sans-serif" font-size="10" text-anchor="start"><tspan fill="#1A1A1A" fill-opacity="1.000">safeDemandToOutChannel</tspan></text>
   <text x="952" y="650" font-family="Roboto, sans-serif" font-size="10" text-anchor="start"><tspan fill="#1A1A1A" fill-opacity="1.000">l3QnaChannel</tspan></text>
   <text x="863" y="333.4" font-family="Roboto, sans-serif" font-size="8" text-anchor="start"><tspan fill="#1A1A1A" fill-opacity="1.000">^accelerationInput</tspan></text>
   <g transform="translate(930,307) scale(1.167)" stroke="#9A9A9A" stroke-opacity="1.000">
@@ -288,18 +288,18 @@
   <text x="726" y="722" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#1F6FEB" fill-opacity="1.000">of ThrottleControlCommand</tspan></text>
   <text x="725.5" y="305" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#1F6FEB" fill-opacity="1.000">«flow»</tspan></text>
   <text x="726" y="317" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#1F6FEB" fill-opacity="1.000">of AccelerationPedalPosition</tspan></text>
-  <text x="1054" y="897" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#C8D1DA" fill-opacity="0.400">=</tspan></text>
-  <text x="1054" y="871" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#C8D1DA" fill-opacity="0.400">=</tspan></text>
-  <text x="1054" y="845" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#C8D1DA" fill-opacity="0.400">=</tspan></text>
-  <text x="1054" y="819" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#C8D1DA" fill-opacity="0.400">=</tspan></text>
-  <text x="726" y="795" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#C8D1DA" fill-opacity="0.400">=</tspan></text>
+  <text x="1054" y="897" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#000000" fill-opacity="1.000">=</tspan></text>
+  <text x="1054" y="871" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#000000" fill-opacity="1.000">=</tspan></text>
+  <text x="1054" y="845" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#000000" fill-opacity="1.000">=</tspan></text>
+  <text x="1054" y="819" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#000000" fill-opacity="1.000">=</tspan></text>
+  <text x="726" y="795" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#000000" fill-opacity="1.000">=</tspan></text>
   <text x="861" y="735.4" font-family="Roboto, sans-serif" font-size="8" text-anchor="start"><tspan fill="#1A1A1A" fill-opacity="1.000">.torqueIntervention</tspan></text>
   <g transform="translate(930,703) scale(1.867)" fill="#1A1A1A" fill-opacity="1.000">
     <circle cx="3.75" cy="3.75" r="2.25" fill="#1A1A1A" stroke="#1A1A1A" data-render="filled" fill-opacity="1.000" stroke-opacity="1.000"/>
   </g>
-  <text x="1054" y="769" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#C8D1DA" fill-opacity="0.400">=</tspan></text>
-  <text x="1054" y="267" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#C8D1DA" fill-opacity="0.400">=</tspan></text>
-  <text x="1054" y="241" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#C8D1DA" fill-opacity="0.400">=</tspan></text>
-  <text x="1054" y="215" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#C8D1DA" fill-opacity="0.400">=</tspan></text>
-  <text x="726" y="191" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#C8D1DA" fill-opacity="0.400">=</tspan></text>
+  <text x="1054" y="769" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#000000" fill-opacity="1.000">=</tspan></text>
+  <text x="1054" y="267" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#000000" fill-opacity="1.000">=</tspan></text>
+  <text x="1054" y="241" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#000000" fill-opacity="1.000">=</tspan></text>
+  <text x="1054" y="215" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#000000" fill-opacity="1.000">=</tspan></text>
+  <text x="726" y="191" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#000000" fill-opacity="1.000">=</tspan></text>
 </svg>

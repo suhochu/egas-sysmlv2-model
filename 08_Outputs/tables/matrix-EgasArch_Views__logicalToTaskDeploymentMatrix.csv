@@ -1,8 +1,0 @@
-﻿,<TASK-L1> l1ControlTask,<TASK-L2M> l2MonitorTask,<TASK-L2R> l2ReactionOutputTask,<TASK-L3> l3QnaTask
-<LC-01> l1InputDiagnostics,↗,,,
-<LC-02> l1Control,↗,,,
-<LC-03> l2Monitor,,↗,,
-<LC-04> l2Reaction,,,↗,
-<LC-05> l2Output,,,↗,
-<LC-06> l3Monitor,,,,↗
-<SUD-L2> l2MonitorSud,,↗,,

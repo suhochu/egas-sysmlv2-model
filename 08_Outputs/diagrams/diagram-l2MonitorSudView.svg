@@ -79,26 +79,26 @@
   <path d="M 1725,727 H 1739 V 741 H 1725 V 727 Z" fill="#FFFFFF" fill-opacity="1.000" stroke="#336680" stroke-opacity="1.000" stroke-width="0.5"/>
   <path d="M 1725,761 H 1739 V 775 H 1725 V 761 Z" fill="#FFFFFF" fill-opacity="1.000" stroke="#336680" stroke-opacity="1.000" stroke-width="0.5"/>
   <path d="M 1725,796 H 1739 V 810 H 1725 V 796 Z" fill="#FFFFFF" fill-opacity="1.000" stroke="#336680" stroke-opacity="1.000" stroke-width="0.5"/>
-  <polyline points="2091,391 2065,391 2065,413 705,413 705,1146 78,1146 78,1118 242,1118" fill="none" stroke="#C8D1DA" stroke-opacity="0.400" stroke-width="0.5"/>
-  <polyline points="2091,353.2 78,353.2 78,1083 242,1083" fill="none" stroke="#C8D1DA" stroke-opacity="0.400" stroke-width="0.5"/>
-  <polyline points="2091,297 2065,297 2065,327 715,327 715,734 948,734" fill="none" stroke="#C8D1DA" stroke-opacity="0.400" stroke-width="0.5"/>
-  <polyline points="2091,305 68,305 68,1049 242,1049" fill="none" stroke="#C8D1DA" stroke-opacity="0.400" stroke-width="0.5"/>
-  <polyline points="2091,267.2 58,267.2 58,1014 242,1014" fill="none" stroke="#C8D1DA" stroke-opacity="0.400" stroke-width="0.5"/>
-  <polyline points="2091,578.2 1504,578.2 1504,1019 735,1019 735,768 948,768" fill="none" stroke="#C8D1DA" stroke-opacity="0.400" stroke-width="0.5"/>
-  <polyline points="2091,612.2 1514,612.2 1514,1029 755,1029 755,947 957,947" fill="none" stroke="#C8D1DA" stroke-opacity="0.400" stroke-width="0.5"/>
-  <polyline points="2091,646.2 1524,646.2 1524,1039 765,1039 765,981 957,981" fill="none" stroke="#C8D1DA" stroke-opacity="0.400" stroke-width="0.5"/>
-  <polyline points="2091,840.6 1554,840.6 1554,803 1725,803" fill="none" stroke="#C8D1DA" stroke-opacity="0.400" stroke-width="0.5"/>
+  <polyline points="2091,297 2065,297 2065,327 715,327 715,734 948,734" fill="none" stroke="#000000" stroke-opacity="1.000" stroke-width="0.5"/>
+  <polyline points="2091,305 68,305 68,1049 242,1049" fill="none" stroke="#000000" stroke-opacity="1.000" stroke-width="0.5"/>
+  <polyline points="2091,267.2 58,267.2 58,1014 242,1014" fill="none" stroke="#000000" stroke-opacity="1.000" stroke-width="0.5"/>
+  <polyline points="2091,510.2 1484,510.2 1484,816 765,816 765,912 957,912" fill="none" stroke="#000000" stroke-opacity="1.000" stroke-width="0.5"/>
+  <polyline points="2091,544.2 1494,544.2 1494,1009 745,1009 745,1117 975,1117" fill="none" stroke="#000000" stroke-opacity="1.000" stroke-width="0.5"/>
+  <polyline points="2091,578.2 1504,578.2 1504,1019 735,1019 735,768 948,768" fill="none" stroke="#000000" stroke-opacity="1.000" stroke-width="0.5"/>
+  <polyline points="2091,612.2 1514,612.2 1514,1029 755,1029 755,947 957,947" fill="none" stroke="#000000" stroke-opacity="1.000" stroke-width="0.5"/>
+  <polyline points="2091,646.2 1524,646.2 1524,1039 765,1039 765,981 957,981" fill="none" stroke="#000000" stroke-opacity="1.000" stroke-width="0.5"/>
+  <polyline points="2091,840.6 1554,840.6 1554,803 1725,803" fill="none" stroke="#000000" stroke-opacity="1.000" stroke-width="0.5"/>
   <polyline points="574,1066 975,1066" fill="none" stroke="#E8590C" stroke-opacity="1.000" stroke-width="0.5"/>
   <polyline points="574,1200.3 755,1200.3 755,1090 975,1090" fill="none" stroke="#E8590C" stroke-opacity="1.000" stroke-width="0.5"/>
   <polyline points="1282,1093 1534,1093 1534,699 1725,699" fill="none" stroke="#E8590C" stroke-opacity="1.000" stroke-width="0.5"/>
   <polyline points="1296,733.8 1725,733.8" fill="none" stroke="#E8590C" stroke-opacity="1.000" stroke-width="0.5"/>
   <polyline points="1297,912.2 1544,912.2 1544,768 1725,768" fill="none" stroke="#E8590C" stroke-opacity="1.000" stroke-width="0.5"/>
-  <polyline points="2091,544.2 1494,544.2 1494,1009 745,1009 745,1117 975,1117" fill="none" stroke="#C8D1DA" stroke-opacity="0.400" stroke-width="0.5"/>
-  <polyline points="2091,510.2 1484,510.2 1484,816 765,816 765,912 957,912" fill="none" stroke="#C8D1DA" stroke-opacity="0.400" stroke-width="0.5"/>
-  <polyline points="2091,476.2 1474,476.2 1474,806 755,806 755,878 957,878" fill="none" stroke="#C8D1DA" stroke-opacity="0.400" stroke-width="0.5"/>
-  <polyline points="2091,435 2065,435 2065,458 1464,458 1464,796 745,796 745,843 957,843" fill="none" stroke="#C8D1DA" stroke-opacity="0.400" stroke-width="0.5"/>
-  <polyline points="2091,443 725,443 725,1156 78,1156 78,1200 267,1200" fill="none" stroke="#C8D1DA" stroke-opacity="0.400" stroke-width="0.5"/>
-  <polyline points="2091,383 765,383 765,699 948,699" fill="none" stroke="#C8D1DA" stroke-opacity="0.400" stroke-width="0.5"/>
+  <polyline points="2091,476.2 1474,476.2 1474,806 755,806 755,878 957,878" fill="none" stroke="#000000" stroke-opacity="1.000" stroke-width="0.5"/>
+  <polyline points="2091,435 2065,435 2065,458 1464,458 1464,796 745,796 745,843 957,843" fill="none" stroke="#000000" stroke-opacity="1.000" stroke-width="0.5"/>
+  <polyline points="2091,443 725,443 725,1156 78,1156 78,1200 267,1200" fill="none" stroke="#000000" stroke-opacity="1.000" stroke-width="0.5"/>
+  <polyline points="2091,383 765,383 765,699 948,699" fill="none" stroke="#000000" stroke-opacity="1.000" stroke-width="0.5"/>
+  <polyline points="2091,391 2065,391 2065,413 705,413 705,1146 78,1146 78,1118 242,1118" fill="none" stroke="#000000" stroke-opacity="1.000" stroke-width="0.5"/>
+  <polyline points="2091,353.2 78,353.2 78,1083 242,1083" fill="none" stroke="#000000" stroke-opacity="1.000" stroke-width="0.5"/>
   <text x="20" y="64" font-family="Roboto, sans-serif" font-size="10" text-anchor="start"><tspan fill="#336680" fill-opacity="1.000" font-style="italic">«view»</tspan><tspan fill="#1A1A1A" fill-opacity="1.000" font-weight="700"> &lt;'VW-04-3'&gt; l2MonitorSudView : InterconnectionView</tspan></text>
   <text x="1983" y="1280" font-family="Roboto, sans-serif" font-size="10" text-anchor="start"><tspan fill="#1A1A1A" fill-opacity="1.000">expose EgasArch_Lwb_L2Monitor::l2MonitorSud</tspan></text>
   <text x="1983" y="1292" font-family="Roboto, sans-serif" font-size="10" text-anchor="start"><tspan fill="#1A1A1A" fill-opacity="1.000">expose EgasArch_Lwb_L2Monitor::l2MonitorSud::*</tspan></text>
@@ -357,20 +357,20 @@
   <path d="M 5,3 L 2,6 L 5,9" fill="none" stroke="#9A9A9A" stroke-width="1" data-render="stroked" stroke-opacity="1.000"/>
   </g>
   </g>
-  <text x="1114" y="424" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#C8D1DA" fill-opacity="0.400">=</tspan></text>
-  <text x="1114" y="364" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#C8D1DA" fill-opacity="0.400">=</tspan></text>
-  <text x="1809" y="338" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#C8D1DA" fill-opacity="0.400">=</tspan></text>
-  <text x="1114" y="312" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#C8D1DA" fill-opacity="0.400">=</tspan></text>
-  <text x="1114" y="278" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#C8D1DA" fill-opacity="0.400">=</tspan></text>
-  <text x="1809" y="589" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#C8D1DA" fill-opacity="0.400">=</tspan></text>
-  <text x="1809" y="623" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#C8D1DA" fill-opacity="0.400">=</tspan></text>
-  <text x="1809" y="657" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#C8D1DA" fill-opacity="0.400">=</tspan></text>
-  <text x="1809" y="851" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#C8D1DA" fill-opacity="0.400">=</tspan></text>
-  <text x="1809" y="555" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#C8D1DA" fill-opacity="0.400">=</tspan></text>
-  <text x="807" y="1128" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#C8D1DA" fill-opacity="0.400">torqueMonitor</tspan></text>
-  <text x="1809" y="521" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#C8D1DA" fill-opacity="0.400">=</tspan></text>
-  <text x="1809" y="487" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#C8D1DA" fill-opacity="0.400">=</tspan></text>
-  <text x="1809" y="461" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#C8D1DA" fill-opacity="0.400">=</tspan></text>
-  <text x="1114" y="450" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#C8D1DA" fill-opacity="0.400">=</tspan></text>
-  <text x="1809" y="398" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#C8D1DA" fill-opacity="0.400">=</tspan></text>
+  <text x="1809" y="338" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#000000" fill-opacity="1.000">=</tspan></text>
+  <text x="1114" y="312" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#000000" fill-opacity="1.000">=</tspan></text>
+  <text x="1114" y="278" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#000000" fill-opacity="1.000">=</tspan></text>
+  <text x="1809" y="521" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#000000" fill-opacity="1.000">=</tspan></text>
+  <text x="1809" y="555" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#000000" fill-opacity="1.000">=</tspan></text>
+  <text x="807" y="1128" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#000000" fill-opacity="1.000">torqueMonitor</tspan></text>
+  <text x="1809" y="589" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#000000" fill-opacity="1.000">=</tspan></text>
+  <text x="1809" y="623" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#000000" fill-opacity="1.000">=</tspan></text>
+  <text x="1809" y="657" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#000000" fill-opacity="1.000">=</tspan></text>
+  <text x="1809" y="851" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#000000" fill-opacity="1.000">=</tspan></text>
+  <text x="1809" y="487" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#000000" fill-opacity="1.000">=</tspan></text>
+  <text x="1809" y="461" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#000000" fill-opacity="1.000">=</tspan></text>
+  <text x="1114" y="450" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#000000" fill-opacity="1.000">=</tspan></text>
+  <text x="1809" y="398" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#000000" fill-opacity="1.000">=</tspan></text>
+  <text x="1114" y="424" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#000000" fill-opacity="1.000">=</tspan></text>
+  <text x="1114" y="364" font-family="Roboto, sans-serif" font-size="10" text-anchor="middle"><tspan fill="#000000" fill-opacity="1.000">=</tspan></text>
 </svg>

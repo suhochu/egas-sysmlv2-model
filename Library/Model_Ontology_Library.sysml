@@ -73,6 +73,7 @@ library package ModelOntologyLibrary {
             enum SimulinkPlant; // Continuous/discrete dynamic plant and control-loop simulation environment.
             enum StateflowChart; // State-chart environment executing modal state machines and guarded transition logic.
             enum SimulinkTest; // Automated test-harness environment executing scenario-based and fault-injection test cases (MIL/SIL).
+            enum RequirementsToolbox; // Requirements authoring, .slreqx/.slmx traceability linking, and RTM coverage reporting environment.
             enum FormalReasoner; // Automated static reasoner or compliance auditor evaluating constraints, independence rules, and traceability invariants.
         }
 

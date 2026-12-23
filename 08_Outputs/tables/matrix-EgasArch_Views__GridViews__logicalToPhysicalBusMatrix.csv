@@ -1,0 +1,6 @@
+﻿,pvsAnalogBus,tpsAnalogBus,engineSensorBus,<BUS-CAN> vehicleCanBus,<BUS-SPI> spiQnaBus,mcuToPowerStageCtrl,l2IcoLine,l3ShutOffLine,brakeSensorBus,ignitionT15McuLine,ignitionT15L3Line,ignitionT15PwrLine,dashboardWarningLine,powerStageToThrottle,fuelInjectorDrive
+l3QnaChannel,,,,,↗,,,,,,,,,,
+l3ShutOffChannel,,,,,,,,↗,,,,,,,
+reactIcoToOutChannel,,,,,,,↗,,,,,,,,
+tpsFeedbackTapChannel,,↗,,,,,,,,,,,,,
+torqueIntervention,,,,↗,,,,,,,,,,,

@@ -1,9 +1,0 @@
-﻿Element,ASIL,Level,RelatedLsms,Rationale
-accelerationPedal,B,L1,LSM-01,Dual-channel PVS1/PVS2 driver demand source
-throttleValve,B,L2,LSM-03,Dual TPS1/TPS2 feedback and fail-safe spring return
-l1InputDiagnostics,B,L1,"LSM-01, LSM-04",Pedal/brake/cruise input plausibility diagnostics
-l1Control,B,L1,"LSM-01, LSM-04, LSM-05",Torque arbitration and limp-home torque limitation
-l2Monitor,B,L2,"LSM-02, LSM-03, LSM-04","Continuous torque, TPS, and external CAN monitoring"
-l2Reaction,B,L2,"LSM-02, LSM-03, LSM-04",Independent L2 safe-state override and ICO escalation
-l2Output,B,L2,"LSM-02, LSM-03, LSM-05",Safe throttle/fuel output gating and shut-off interface
-l3Monitor,B,L3,LSM-05,Independent Q&A MCU supervision and hardwired shut-off

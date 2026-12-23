@@ -2,7 +2,7 @@ library package MathWorksSemanticLibrary {
     doc
     /* Purpose: Project- and domain-independent MathWorks toolchain SysML v2 Semantic Library
      * designed for Model-Based Design (MBD) and automated MathWorks MCP integration across
-     * System Composer, Simulink, Stateflow, Simulink Fault Analyzer, and Simulink Test.
+     * System Composer, Simulink, Stateflow, Simulink Fault Analyzer, Simulink Test, and Requirements Toolbox.
      * Encodes executable architectural, solver, periodic-rate, state-chart, fault-injection,
      * and FDTI/FRTI/FTTI timing-assessment metadata strictly in a standalone library so core
      * SPES 2020 viewpoint layers (`01_Requirements`..`04_Techincal`) remain vendor-neutral.
@@ -10,7 +10,7 @@ library package MathWorksSemanticLibrary {
      * Usage: Import this library exclusively inside concrete Design Revision binding packages
      * or V&V campaign packages (`public import MathWorksSemanticLibrary::*;` or targeted
      * sub-package imports). Annotate bound components, ports, tasks, state machines, faults,
-     * and verification cases with `@Sc*`, `@Sl*`, `@Sf*`, `@Fa*`, and `@Slt*` metadata so
+     * and verification cases with `@Sc*`, `@Sl*`, `@Sf*`, `@Fa*`, `@Slt*`, and `@SlReq*` metadata so
      * MathWorks MCP can deterministically generate System Composer architectures, Simulink
      * models, Stateflow charts, Fault Analyzer fault sets, and Simulink Test harnesses.
      */
@@ -18,6 +18,7 @@ library package MathWorksSemanticLibrary {
     public import SimulinkExecution::*;
     public import StateflowSemantics::*;
     public import SimulinkTestAndFaults::*;
+    public import RequirementsToolboxMapping::*;
 
     // =========================================================================
     // 1. SystemComposerMapping: System Composer Architecture, Components,
@@ -580,4 +581,80 @@ library package MathWorksSemanticLibrary {
             attribute requirementId : String [0..1];
         }
     } // package SimulinkTestAndFaults
+
+    // =========================================================================
+    // 5. RequirementsToolboxMapping: Requirements Toolbox (.slreqx / .slmx)
+    //    Requirement Sets & Implements / Verifies Traceability Links
+    // =========================================================================
+    package RequirementsToolboxMapping {
+        doc
+        /* Purpose: Strongly-typed metadata binding SysML v2 requirements, architectural
+         * components, Stateflow charts, and Simulink Test verification cases to MathWorks
+         * Requirements Toolbox requirement sets (`.slreqx`), link sets (`.slmx`), and
+         * ISO 26262 traceability matrices (RTM) without polluting vendor-neutral `01_Requirements`.
+         * Usage: Attach `@SlReqSetBinding` to the Design Revision binding root and
+         * `@SlReqLinkBinding` to bound components (`implements`) and verification cases (`verifies`).
+         */
+        private import ScalarValues::*;
+
+        enum def SlReqTypeKind {
+            doc
+            /* Requirement category inside a MathWorks Requirements Toolbox `.slreqx` set. */
+            enum functional;
+            enum safetyGoal;
+            enum functionalSafety;
+            enum technicalSafety;
+            enum systemRequirement;
+            enum stakeholderRequirement;
+            enum informational;
+        }
+
+        enum def SlReqLinkKind {
+            doc
+            /* Requirements Toolbox link stereotype (`slreq.createLink` type). */
+            enum implements;
+            enum verifies;
+            enum refines;
+            enum derives;
+            enum relatesTo;
+        }
+
+        enum def SlReqSyncDirectionKind {
+            doc
+            /* Synchronization direction between SysML v2 requirements and `.slreqx`. */
+            enum sysmlToSlreqx;
+            enum bidirectional;
+            enum slreqxReferenceOnly;
+        }
+
+        metadata def SlReqSetBinding {
+            doc
+            /* Purpose: Binds a MathWorks Requirements Toolbox requirement set (`.slreqx`) and
+             * optional link set (`.slmx`) to a concrete Design Revision binding root, naming
+             * the SysML v2 requirement packages to import for automated RTM and coverage reports.
+             * Usage: Attach to the MathWorks-bound Design Revision root (`sampleRevA_MathWorks`).
+             */
+            attribute reqSetFileName : String;
+            attribute linkSetFileName : String [0..1];
+            attribute reqSetName : String;
+            attribute sourceSysmlPackages : String [1..*];
+            attribute syncDirection : SlReqSyncDirectionKind default
+                SlReqSyncDirectionKind::sysmlToSlreqx;
+            attribute generateRtmReport : Boolean default true;
+        }
+
+        metadata def SlReqLinkBinding {
+            doc
+            /* Purpose: Creates typed Requirements Toolbox traceability links (`implements`,
+             * `verifies`, `refines`, etc.) between a System Composer component, Stateflow chart,
+             * or Simulink Test case and one or more requirement IDs in `.slreqx`.
+             * Usage: Attach to bound components (`implements`) or verification cases (`verifies`).
+             */
+            attribute reqSetFileName : String;
+            attribute linkKind : SlReqLinkKind;
+            attribute requirementIds : String [1..*];
+            attribute sourceArtifact : String [0..1];
+            attribute rationale : String [0..1];
+        }
+    } // package RequirementsToolboxMapping
 } // library package MathWorksSemanticLibrary

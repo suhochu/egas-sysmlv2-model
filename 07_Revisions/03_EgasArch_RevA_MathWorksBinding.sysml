@@ -25,6 +25,7 @@ package EgasArch_RevA_MathWorksBinding {
         targets = (
             ToolTargetKind::SysIDE, ToolTargetKind::SystemComposer, ToolTargetKind::SimulinkPlant,
             ToolTargetKind::StateflowChart, ToolTargetKind::SimulinkTest,
+            ToolTargetKind::RequirementsToolbox,
         );
         role = ToolArtifactRole::architectureStructure;
     }
@@ -46,6 +47,18 @@ package EgasArch_RevA_MathWorksBinding {
             dataDictionary = "EGAS_RevA_Dict.sldd";
             profileName = "EGAS_Safety_Profile";
             rootComponent = "EGAS_RevA_System";
+        }
+
+        @SlReqSetBinding {
+            reqSetFileName = "EGAS_RevA_Requirements.slreqx";
+            linkSetFileName = "EGAS_RevA_TraceLinks.slmx";
+            reqSetName = "EGAS_v6_Safety_And_System_Reqs";
+            sourceSysmlPackages = (
+                "EgasArch_Safety_Goal", "EgasArch_Shr_Requirement", "EgasArch_Shr_Fsr",
+                "EgasArch_Sysr_Requirement", "EgasArch_Sysr_L2Monitor",
+            );
+            syncDirection = SlReqSyncDirectionKind::sysmlToSlreqx;
+            generateRtmReport = true;
         }
 
         @SlSolverConfig {
@@ -348,6 +361,12 @@ package EgasArch_RevA_MathWorksBinding {
                         stereotype = "EGAS_Profile.Level1";
                         behaviorModelRef = "SW_LC01_PvsDiag.slx";
                     }
+                    @SlReqLinkBinding {
+                        reqSetFileName = "EGAS_RevA_Requirements.slreqx";
+                        linkKind = SlReqLinkKind::implements;
+                        requirementIds = ("FSR-01", "SYSR-05",);
+                        sourceArtifact = "EGAS_ECU_SW/LC01_L1InputDiagnostics";
+                    }
                     state :>> pvsDiagBehavior {
                         @SfChartBinding {
                             chartName = "SM_LC01_PvsDiagnostics";
@@ -394,6 +413,12 @@ package EgasArch_RevA_MathWorksBinding {
                         stereotype = "EGAS_Profile.Level2";
                         behaviorModelRef = "SW_LC04_L2Reaction.slx";
                     }
+                    @SlReqLinkBinding {
+                        reqSetFileName = "EGAS_RevA_Requirements.slreqx";
+                        linkKind = SlReqLinkKind::implements;
+                        requirementIds = ("FSR-03", "SYSR-03", "SYSR-21",);
+                        sourceArtifact = "EGAS_ECU_SW/LC04_L2Reaction";
+                    }
                     state :>> reactionBehavior {
                         @SfChartBinding {
                             chartName = "SM_LC04_L2Reaction";
@@ -423,6 +448,12 @@ package EgasArch_RevA_MathWorksBinding {
                         implKind = ScComponentImplKind::stateflowBehavior;
                         stereotype = "EGAS_Profile.PowerOutputStage";
                         behaviorModelRef = "HW_LC05_OutputStage.slx";
+                    }
+                    @SlReqLinkBinding {
+                        reqSetFileName = "EGAS_RevA_Requirements.slreqx";
+                        linkKind = SlReqLinkKind::implements;
+                        requirementIds = ("FSR-03", "SYSR-03", "SYSR-21",);
+                        sourceArtifact = "EGAS_ECU_SW/LC05_L2OutputStage";
                     }
                     state :>> outputBehavior {
                         @SfChartBinding {
@@ -464,6 +495,12 @@ package EgasArch_RevA_MathWorksBinding {
                         implKind = ScComponentImplKind::stateflowBehavior;
                         stereotype = "EGAS_Profile.Level3ASIC";
                         behaviorModelRef = "HW_LC06_L3Monitor.slx";
+                    }
+                    @SlReqLinkBinding {
+                        reqSetFileName = "EGAS_RevA_Requirements.slreqx";
+                        linkKind = SlReqLinkKind::implements;
+                        requirementIds = ("SG-01", "FSR-07", "SYSR-04",);
+                        sourceArtifact = "EGAS_ECU_SW/LC06_L3Monitor";
                     }
                     state :>> l3MonitorBehavior {
                         @SfChartBinding {
@@ -518,6 +555,12 @@ package EgasArch_RevA_MathWorksBinding {
                     stereotype = "EGAS_Profile.Level2";
                     behaviorModelRef = "SW_SUD_L2_3_ExcessJudge.slx";
                 }
+                @SlReqLinkBinding {
+                    reqSetFileName = "EGAS_RevA_Requirements.slreqx";
+                    linkKind = SlReqLinkKind::implements;
+                    requirementIds = ("FSR-06", "SYSR-02",);
+                    sourceArtifact = "EGAS_ECU_SW/LC03_L2Monitor_SUD/SUD_L2_3_ExcessJudge";
+                }
                 state :>> excessJudgeBehavior {
                     // Maps SysML leaf state machine <'SM-SUD02'> hosted on part SUD-L2-3
                     @SfChartBinding {
@@ -543,6 +586,12 @@ package EgasArch_RevA_MathWorksBinding {
                     stereotype = "EGAS_Profile.Level2";
                     behaviorModelRef = "SW_SUD_L2_4_ExtGuard.slx";
                 }
+                @SlReqLinkBinding {
+                    reqSetFileName = "EGAS_RevA_Requirements.slreqx";
+                    linkKind = SlReqLinkKind::implements;
+                    requirementIds = ("FSR-04", "SYSR-08",);
+                    sourceArtifact = "EGAS_ECU_SW/LC03_L2Monitor_SUD/SUD_L2_4_ExternalRequestGuard";
+                }
                 state :>> extGuardBehavior {
                     @SfChartBinding {
                         chartName = "SM_SUD04_ExternalRequestGuard";
@@ -566,6 +615,12 @@ package EgasArch_RevA_MathWorksBinding {
                     implKind = ScComponentImplKind::stateflowBehavior;
                     stereotype = "EGAS_Profile.Level2";
                     behaviorModelRef = "SW_SUD_L2_5_ThrottleDiag.slx";
+                }
+                @SlReqLinkBinding {
+                    reqSetFileName = "EGAS_RevA_Requirements.slreqx";
+                    linkKind = SlReqLinkKind::implements;
+                    requirementIds = ("FSR-02", "FSR-05", "SYSR-07", "SYSR-09",);
+                    sourceArtifact = "EGAS_ECU_SW/LC03_L2Monitor_SUD/SUD_L2_5_ThrottleActuatorDiag";
                 }
                 state :>> throttleDiagBehavior {
                     @SfChartBinding {
@@ -848,6 +903,12 @@ package EgasArch_RevA_MathWorksBinding {
             mustRemainLatched = true;
             requirementId = "FSR-01";
         }
+        @SlReqLinkBinding {
+            reqSetFileName = "EGAS_RevA_Requirements.slreqx";
+            linkKind = SlReqLinkKind::verifies;
+            requirementIds = ("SG-01", "FSR-01", "SYSR-05", "SYSR-03",);
+            sourceArtifact = "EGAS_RevA_FTTI_Tests.mldatx::TC_PSM01_PVS_Deviation";
+        }
     }
 
     // PSM-02: L2 Torque Excess Monitoring -> TorqueLimited
@@ -912,6 +973,12 @@ package EgasArch_RevA_MathWorksBinding {
             expectedValue = "TorqueLimited";
             mustRemainLatched = true;
             requirementId = "FSR-06";
+        }
+        @SlReqLinkBinding {
+            reqSetFileName = "EGAS_RevA_Requirements.slreqx";
+            linkKind = SlReqLinkKind::verifies;
+            requirementIds = ("SG-01", "FSR-06", "SYSR-02", "SYSR-03",);
+            sourceArtifact = "EGAS_RevA_FTTI_Tests.mldatx::TC_PSM02_TorqueExcess";
         }
     }
 
@@ -979,6 +1046,12 @@ package EgasArch_RevA_MathWorksBinding {
             mustRemainLatched = true;
             requirementId = "FSR-02";
         }
+        @SlReqLinkBinding {
+            reqSetFileName = "EGAS_RevA_Requirements.slreqx";
+            linkKind = SlReqLinkKind::verifies;
+            requirementIds = ("SG-01", "FSR-02", "SYSR-07", "SYSR-21",);
+            sourceArtifact = "EGAS_RevA_FTTI_Tests.mldatx::TC_PSM03a_TPS_Drift";
+        }
     }
 
     // PSM-03: Throttle Actuator Stuck Fault (FLT-04) -> FuelCutOff (ICO)
@@ -1045,6 +1118,12 @@ package EgasArch_RevA_MathWorksBinding {
             mustRemainLatched = true;
             requirementId = "FSR-05";
         }
+        @SlReqLinkBinding {
+            reqSetFileName = "EGAS_RevA_Requirements.slreqx";
+            linkKind = SlReqLinkKind::verifies;
+            requirementIds = ("SG-01", "FSR-05", "SYSR-09", "SYSR-21",);
+            sourceArtifact = "EGAS_RevA_FTTI_Tests.mldatx::TC_PSM03_ThrottleStuck";
+        }
     }
 
     // PSM-04: External CAN Torque Request Fault (FLT-05) -> TorqueLimited
@@ -1108,6 +1187,12 @@ package EgasArch_RevA_MathWorksBinding {
             expectedValue = "TorqueLimited";
             mustRemainLatched = true;
             requirementId = "FSR-04";
+        }
+        @SlReqLinkBinding {
+            reqSetFileName = "EGAS_RevA_Requirements.slreqx";
+            linkKind = SlReqLinkKind::verifies;
+            requirementIds = ("SG-01", "FSR-04", "SYSR-08", "SYSR-03",);
+            sourceArtifact = "EGAS_RevA_FTTI_Tests.mldatx::TC_PSM04_ExternalCanTimeout";
         }
     }
 
@@ -1176,6 +1261,12 @@ package EgasArch_RevA_MathWorksBinding {
             mustRemainLatched = true;
             requirementId = "FSR-07";
         }
+        @SlReqLinkBinding {
+            reqSetFileName = "EGAS_RevA_Requirements.slreqx";
+            linkKind = SlReqLinkKind::verifies;
+            requirementIds = ("SG-01", "FSR-07", "SYSR-04",);
+            sourceArtifact = "EGAS_RevA_FTTI_Tests.mldatx::TC_PSM05_L3_ShutOff";
+        }
     }
 
     // Nominal Driving Baseline (No Faults Active)
@@ -1195,6 +1286,12 @@ package EgasArch_RevA_MathWorksBinding {
             expectedValue = "NormalOperation";
             mustRemainLatched = false;
             requirementId = "Shr-01";
+        }
+        @SlReqLinkBinding {
+            reqSetFileName = "EGAS_RevA_Requirements.slreqx";
+            linkKind = SlReqLinkKind::verifies;
+            requirementIds = "Shr-01";
+            sourceArtifact = "EGAS_RevA_FTTI_Tests.mldatx::TC_NOM01_NominalDriving";
         }
     }
 } // package EgasArch_RevA_MathWorksBinding
