@@ -538,7 +538,8 @@ package EgasArch_Views {
                 attribute :>> representation = Rep::combinedName;
                 expose EgasArch_Lwb_Logical::logicalEgasWb::ecu::*;
                 expose EgasArch_Lwb_L2Monitor::l2MonitorSud;
-                filter as SysML::PartUsage hastype SysML::PartUsage;
+                filter @ SysML::PartUsage;
+                filter @ SysML::PartUsage and not (@ SysML::ConnectionUsage);
             }
 
             view :>> columnView {
@@ -559,6 +560,9 @@ package EgasArch_Views {
         // =========================================================================
         // VW-09b: RTOS Tasks & HW-Mapped Logical Parts -> Physical Hardware Nodes (7 x 5)
         // =========================================================================
+        // =========================================================================
+        // VW-09b: RTOS Tasks & HW-Mapped Logical Parts -> Physical Hardware Nodes (7 x 5)
+        // =========================================================================
         view <'VW-09b'> taskAndLogicalToHardwareMatrix : MVD::MatrixView {
             doc
             /* Allocation matrix tracing RTOS Tasks and directly mapped Logical Parts (`LC-PED`, `LC-THR`, `LC-05`) to Physical Hardware (`HW-*`). */
@@ -573,7 +577,8 @@ package EgasArch_Views {
                 expose EgasArch_Lwb_Logical::logicalEgasWb::ecu::l2Output;
                 filter (
                     @ SysML::ActionUsage or
-                    (as SysML::PartUsage hastype SysML::PartUsage and
+                    (@ SysML::PartUsage and
+                        not (@ SysML::ConnectionUsage) and
                         not (@ EgasArch_Tv_Tasks::Scheduler))
                 );
             }
@@ -583,7 +588,7 @@ package EgasArch_Views {
                 attribute :>> representation = Rep::combinedName;
                 attribute :>> verticalColumnNames = true;
                 expose EgasArch_Tv_Hardware::technicalEgasPlatform::*;
-                filter as SysML::PartUsage hastype SysML::PartUsage;
+                filter @ SysML::PartUsage and not (@ SysML::ConnectionUsage);
             }
 
             view :>> cellView {
@@ -593,6 +598,9 @@ package EgasArch_Views {
             }
         }
 
+        // =========================================================================
+        // VW-09c: Logical Channels / Ports -> Physical Buses & Hardwired Lines
+        // =========================================================================
         // =========================================================================
         // VW-09c: Logical Channels / Ports -> Physical Buses & Hardwired Lines
         // =========================================================================
@@ -616,7 +624,7 @@ package EgasArch_Views {
                 attribute :>> representation = Rep::combinedName;
                 attribute :>> verticalColumnNames = true;
                 expose EgasArch_Tv_Hardware::technicalEgasPlatform::*;
-                filter as SysML::ConnectionUsage hastype SysML::ConnectionUsage;
+                filter @ SysML::ConnectionUsage;
             }
 
             view :>> cellView {
@@ -638,7 +646,7 @@ package EgasArch_Views {
 
             expose EgasArch_Val_Validation::*;
             expose EgasArch_Ver_Verification::*;
-            filter as SysML::VerificationCaseDefinition hastype SysML::VerificationCaseDefinition;
+            filter @ SysML::VerificationCaseDefinition;
 
             view Case :> columnViews {
                 :>> columnFeature = baseViewElement;
